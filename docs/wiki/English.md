@@ -25,6 +25,14 @@ Keep frequently used scripts in your personal favorites, open them from the tool
 - **Your script collection at a glance:** A compact statistics overview shows active and inactive snippets, script types and folder blocks.
 - **Work the way you prefer:** Personal display options, script counters and menu entry limits apply per user and website.
 
+<a id="video-walkthrough"></a>
+
+## Video walkthrough
+
+Find scripts faster with global search, personal favorites and the WordPress toolbar.
+
+[![Watch the English Advanced Scripts QuickNav video on YouTube](https://raw.githubusercontent.com/deckerweb/advanced-scripts-quicknav/main/assets-github/video-preview-en.svg)](https://www.youtube.com/watch?v=Mldio3A6j1U)
+
 ## Quick start
 
 1. Upload the release ZIP through Plugins → Add New → Upload Plugin.

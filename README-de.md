@@ -6,7 +6,7 @@
 
 **Version:** 1.3.3 · **WordPress:** 6.7+ · **PHP:** 8.1+ · **GPL-2.0-or-later**
 
-[English](README.md) · [Anleitung und vollständige FAQ](docs/wiki/Deutsch.md) · [GitHub](https://github.com/deckerweb/advanced-scripts-quicknav)
+[English](README.md) · [Anleitung und vollständige FAQ](docs/wiki/Deutsch.md) · [Plugin-Website](https://deckerwebplugins.com/de/plugins/advanced-scripts-quicknav/) · [GitHub](https://github.com/deckerweb/advanced-scripts-quicknav)
 
 [Plugin-ZIP herunterladen](https://github.com/deckerweb/advanced-scripts-quicknav/releases/latest/download/advanced-scripts-quicknav.zip) · [Releases](https://github.com/deckerweb/advanced-scripts-quicknav/releases)
 
@@ -14,6 +14,7 @@
 
 - [Auf einen Blick](#section-0)
 - [Installation](#section-1)
+- [Video-Anleitung (Englisch)](#video-anleitung)
 - [Updates und Library](#section-2)
 - [Konfiguration](#section-3)
 - [Häufige Fragen](#section-4)
@@ -44,6 +45,14 @@ Stelle häufig benötigte Scripts persönlich zusammen, öffne sie über die Too
 
 - **Die Script-Sammlung auf einen Blick:** Eine übersichtliche Statistik zeigt aktive und inaktive Snippets, Script-Typen und Ordnerblockaden.
 - **So arbeiten, wie es zu dir passt:** Persönliche Anzeigeoptionen, Script-Zähler und begrenzte Menülisten gelten pro Benutzer und Website.
+
+<a id="video-anleitung"></a>
+
+## Video-Anleitung (Englisch)
+
+Finde Scripts schneller: mit globaler Suche, persönlichen Favoriten und der WordPress-Toolbar.
+
+[![Englische Video-Anleitung zu Advanced Scripts QuickNav auf YouTube ansehen](assets-github/video-preview-en.svg)](https://www.youtube.com/watch?v=Mldio3A6j1U)
 
 <a id="section-1"></a>
 
@@ -190,7 +199,7 @@ Das Plugin integriert deckerweb GitHub Updater V2 in das reguläre WordPress-Upd
 
 Ein unabhängiges Add-on von David Decker – DECKERWEB. Advanced Scripts wird von Clean Plugins entwickelt. QuickNav enthält keinen Premium-Quellcode von Advanced Scripts.
 
-[Projekt unterstützen](https://ko-fi.com/deckerweb) · [Newsletter](https://eepurl.com/gbAUUn) · [Advanced Scripts kaufen (Affiliate-Link)](https://r.freemius.com/6334/142255/)
+[Projekt unterstützen](https://ko-fi.com/deckerweb) · [Newsletter](https://deckerwebplugins.com/newsletter/?source=advanced-scripts-quicknav&platform=github&lang=de) · [Advanced Scripts kaufen (Affiliate-Link)](https://r.freemius.com/6334/142255/)
 
 GPL v2 oder höher. Neue QuickNav-Grafiken: © 2026 David Decker – DECKERWEB. Vorhandene Drittanbieter-Icons behalten ihre Urheberzuordnung.
 

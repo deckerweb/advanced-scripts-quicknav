@@ -63,3 +63,7 @@ Stelle häufig benötigte Scripts persönlich zusammen, öffne sie über die Too
 
 - **Die Script-Sammlung auf einen Blick:** Eine übersichtliche Statistik zeigt aktive und inaktive Snippets, Script-Typen und Ordnerblockaden.
 - **So arbeiten, wie es zu dir passt:** Persönliche Anzeigeoptionen, Script-Zähler und begrenzte Menülisten gelten pro Benutzer und Website.
+
+## Video walkthrough / Video-Anleitung (Englisch)
+
+[![Watch the English video / Englische Video-Anleitung ansehen](https://raw.githubusercontent.com/deckerweb/advanced-scripts-quicknav/main/assets-github/video-preview-en.svg)](https://www.youtube.com/watch?v=Mldio3A6j1U)

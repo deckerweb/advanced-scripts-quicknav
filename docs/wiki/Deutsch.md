@@ -25,6 +25,14 @@ Stelle häufig benötigte Scripts persönlich zusammen, öffne sie über die Too
 - **Die Script-Sammlung auf einen Blick:** Eine übersichtliche Statistik zeigt aktive und inaktive Snippets, Script-Typen und Ordnerblockaden.
 - **So arbeiten, wie es zu dir passt:** Persönliche Anzeigeoptionen, Script-Zähler und begrenzte Menülisten gelten pro Benutzer und Website.
 
+<a id="video-anleitung"></a>
+
+## Video-Anleitung (Englisch)
+
+Finde Scripts schneller: mit globaler Suche, persönlichen Favoriten und der WordPress-Toolbar.
+
+[![Englische Video-Anleitung zu Advanced Scripts QuickNav auf YouTube ansehen](https://raw.githubusercontent.com/deckerweb/advanced-scripts-quicknav/main/assets-github/video-preview-en.svg)](https://www.youtube.com/watch?v=Mldio3A6j1U)
+
 ## Schnellstart
 
 1. Lade das Release-ZIP hoch: Plugins → Plugin hinzufügen → Plugin hochladen.
